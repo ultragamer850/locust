@@ -1104,7 +1104,7 @@ local Rad = math.rad
 Empyrean = Start({
 	Accessories = {
 		-- Swords / Spears Rig
-		{ Name = "RigTorso", MeshId = "111946216585470",  TextureId = "85260593368362", Offset = CFrame.new(0, -2, 0) * CFrame.Angles(0, Rad(0), Rad(90)) },
+		{ Name = "RigTorso", MeshId = "111946216585470",  TextureId = "85260593368362", Offset = CFrame.new(0, -1, 0) * CFrame.Angles(0, Rad(0), Rad(90)) },
 		{ Name = "RigUpperRL", MeshId = "76624859423759",  TextureId = "81203167910667", Offset = CFrame.new(0, 1.25, 0) * CFrame.Angles(Rad(0), Rad(-180), Rad(135)) },
 		{ Name = "RigUpperLL", MeshId = "76624859423759",  TextureId = "124580012086562", Offset = CFrame.new(0, 1.25, 0) * CFrame.Angles(Rad(0), 0, Rad(135)) },
 		{ Name = "RigLowerRL", MeshId = "18610679741",  TextureId = "18625348232", Offset = CFrame.new(.2, 2, 0) * CFrame.Angles(Rad(135),  Rad(0), Rad(0)) },
